@@ -1,6 +1,6 @@
 #!/bin/bash
 PROJECT_ID="gcp-exploration-492301"
-BUCKET="gs://client-data-bucket"
+BUCKET="gs://client-data-bucket-91"
 
 gsutil mb -l us-central1 $BUCKET
 gsutil cp telco_churn.csv ${BUCKET}/raw/telco_churn.csv
