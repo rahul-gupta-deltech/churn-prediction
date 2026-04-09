@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["preprocess"]
+
+[tool.uv.workspace]
+members = [
+    ".",
+]
+
+[tool.uv.sources]
+churn-prediction = { workspace = true }
+
+[project]
+name = "churn-prediction"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "db-dtypes>=1.5.1",
+    "google-cloud-bigquery>=3.41.0",
+    "google-cloud-bigquery-storage>=2.37.0",
+    "numpy>=2.4.4",
+    "pandas>=2.3.3",
+    "pyarrow>=23.0.1",
+    "pytest>=9.0.3",
+]
+
+[dependency-groups]
+dev = [
+    "churn-prediction",
+]

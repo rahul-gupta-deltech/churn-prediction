@@ -2,3 +2,8 @@
 .xlsx
 .doc
 .pdf
+
+# Python file
+.DS_Store
+.python-version
+.pyc
